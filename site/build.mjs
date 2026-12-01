@@ -248,38 +248,26 @@ const SPONSORS = [
     },
   },
   {
-  "tier": "standard",
-  "img": "apixo-ai-zh.jpg",
-  "w": 450,
-  "h": 250,
-  "logo": "apixo-ai-en.jpg",
-  "url": "https://apixo.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=github_readme&utm_content=jnmetacode_superpowers-zh",
-  "name": {
-    "zh": "APIXO",
-    "en": "APIXO",
-    "zht": "APIXO"
+    tier: 'standard', logo: 'modelgo-black.svg', wordmark: true,
+    url: 'https://modelgo.ai/?utm_source=superpowers-zh&utm_medium=sponsorship&utm_content=website&campaign_id=superpowers-zh&ad_group_id=website',
+    name: { zh: 'ModelGo', en: 'ModelGo', zht: 'ModelGo' },
+    alt: { zh: 'ModelGo', en: 'ModelGo', zht: 'ModelGo' },
+    desc: {
+      zh: 'ModelGo 是稳定的企业级 AI 大模型 API 平台，一个 API Key 即可调用 Claude、GPT、Gemini、DeepSeek 等最新主流模型，兼容 OpenAI 与 Anthropic 协议。调用费用逐笔可查，提供可视化看板，支持预算与消费上限管理。',
+      en: 'ModelGo is a reliable enterprise API platform for large AI models. Use one API key to access the latest Claude, GPT, Gemini and DeepSeek models via the OpenAI or Anthropic protocol. Track the cost of each request, view usage on a dashboard, and manage budgets and spending limits.',
+      zht: 'ModelGo 是穩定的企業級 AI 大模型 API 平台，一個 API Key 即可呼叫 Claude、GPT、Gemini、DeepSeek 等最新主流模型，相容於 OpenAI 與 Anthropic 協定。呼叫費用可逐筆查詢，並提供視覺化儀表板，支援預算與消費上限管理。',
+    },
+    perk: {
+      zh: '🎁 注册即享 6 折 DeepSeek V4.1 Flash，首次充值可享 25 美元奖励。',
+      en: '🎁 Sign up for 40% off DeepSeek V4.1 Flash and get a $25 bonus on your first top-up.',
+      zht: '🎁 註冊即享 6 折 DeepSeek V4.1 Flash，首次儲值可享 25 美元獎勵。',
+    },
+    perkShort: {
+      zh: '注册享 DeepSeek V4.1 Flash 6 折，首充可享 25 美元奖励',
+      en: '40% off DeepSeek V4.1 Flash on sign-up; $25 first top-up bonus',
+      zht: '註冊享 DeepSeek V4.1 Flash 6 折，首儲可享 25 美元獎勵',
+    },
   },
-  "alt": {
-    "zh": "APIXO：AI 图片与视频创作｜黑五特惠",
-    "en": "APIXO: AI Image & Video Creation | Black Friday Deals",
-    "zht": "APIXO：AI 圖片與影片創作｜黑五特惠"
-  },
-  "desc": {
-    "zh": "感谢 APIXO 赞助本项目！无需编程，在 APIXO 网页端即可生成 AI 图片与视频，也可通过 API 接入自己的应用与自动化工作流。黑五期间，seedream5.5仅 $0.014/张，原价 $0.02/张，限时 7 折。指定模型与规格较活动页列示的市场参考价最高省 66%，优惠自动生效，无需优惠码。活动截至北京时间 2026 年 12 月 31 日 23:59。",
-    "en": "Thanks to APIXO for sponsoring this project! Create AI images and videos in your browser with no coding required, or use the API to connect your apps and automated workflows. For Black Friday, seedream5.5 is just $0.014/image, down from $0.02—30% off. Selected models and specifications are up to 66% below the market reference prices listed on the campaign page. Discounts apply automatically; no promo code needed. Ends December 31, 2026 at 7:59 AM Pacific Time.",
-    "zht": "感謝 APIXO 贊助本專案！無需編程，在 APIXO 網頁端即可生成 AI 圖片與影片，也可透過 API 接入自己的應用與自動化工作流程。黑五期間，seedream5.5僅 $0.014/張，原價 $0.02/張，限時 7 折。指定模型與規格較活動頁列示的市場參考價最高省 66%，優惠自動生效，無需優惠碼。活動截至北京時間 2026 年 12 月 31 日 23:59。"
-  },
-  "perk": {
-    "zh": "优惠自动生效，无需优惠码",
-    "en": "Discounts apply automatically; no promo code needed",
-    "zht": "優惠自動生效，無需優惠碼"
-  },
-  "perkShort": {
-    "zh": "Seedream 5.5（1K）$0.014/张",
-    "en": "Seedream 5.5 (1K) $0.014/image",
-    "zht": "Seedream 5.5（1K）$0.014/張"
-  }
-},
   {
     tier: 'standard',
     img: '88api.jpg', w: 1254, h: 1254, code: '',
@@ -312,6 +300,39 @@ const SPONSORS = [
       zht: '新使用者註冊即送體驗額度',
     },
   },
+  {
+  "tier": "standard",
+  "img": "apixo-ai-zh.jpg",
+  "w": 450,
+  "h": 250,
+  "logo": "apixo-ai-en.jpg",
+  "url": "https://apixo.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=github_readme&utm_content=jnmetacode_superpowers-zh",
+  "name": {
+    "zh": "APIXO",
+    "en": "APIXO",
+    "zht": "APIXO"
+  },
+  "alt": {
+    "zh": "APIXO：AI 图片与视频创作｜黑五特惠",
+    "en": "APIXO: AI Image & Video Creation | Black Friday Deals",
+    "zht": "APIXO：AI 圖片與影片創作｜黑五特惠"
+  },
+  "desc": {
+    "zh": "感谢 APIXO 赞助本项目！无需编程，在 APIXO 网页端即可生成 AI 图片与视频，也可通过 API 接入自己的应用与自动化工作流。黑五期间，seedream5.5仅 $0.014/张，原价 $0.02/张，限时 7 折。指定模型与规格较活动页列示的市场参考价最高省 66%，优惠自动生效，无需优惠码。活动截至北京时间 2026 年 12 月 31 日 23:59。",
+    "en": "Thanks to APIXO for sponsoring this project! Create AI images and videos in your browser with no coding required, or use the API to connect your apps and automated workflows. For Black Friday, seedream5.5 is just $0.014/image, down from $0.02—30% off. Selected models and specifications are up to 66% below the market reference prices listed on the campaign page. Discounts apply automatically; no promo code needed. Ends December 31, 2026 at 7:59 AM Pacific Time.",
+    "zht": "感謝 APIXO 贊助本專案！無需編程，在 APIXO 網頁端即可生成 AI 圖片與影片，也可透過 API 接入自己的應用與自動化工作流程。黑五期間，seedream5.5僅 $0.014/張，原價 $0.02/張，限時 7 折。指定模型與規格較活動頁列示的市場參考價最高省 66%，優惠自動生效，無需優惠碼。活動截至北京時間 2026 年 12 月 31 日 23:59。"
+  },
+  "perk": {
+    "zh": "优惠自动生效，无需优惠码",
+    "en": "Discounts apply automatically; no promo code needed",
+    "zht": "優惠自動生效，無需優惠碼"
+  },
+  "perkShort": {
+    "zh": "Seedream 5.5（1K）$0.014/张",
+    "en": "Seedream 5.5 (1K) $0.014/image",
+    "zht": "Seedream 5.5（1K）$0.014/張"
+  }
+},
   {
     tier: 'standard',
     img: 'cubence.jpg', w: 800, h: 333, code: 'AGENCY',
@@ -1171,8 +1192,9 @@ function renderSponsors(lang) {
   const cards = standard.map(s => s.name.en === 'APIXO' ? apixoCard(s) : `
     <article class="sponsor-card">
       <a class="sc-head" href="${esc(s.url)}" target="_blank" rel="sponsored nofollow noopener">
+        ${s.wordmark ? `<img class="sc-wordmark" src="/assets/sponsors/${s.logo}" alt="${esc(s.alt[lang])}" loading="lazy">` : `
         <span class="sc-logo"><img src="/assets/sponsors/${s.logo}" alt="" width="36" height="36" loading="lazy"></span>
-        <b>${esc(s.name[lang])}</b>
+        <b>${esc(s.name[lang])}</b>`}
         <span class="sc-ext" aria-hidden="true">↗</span>
       </a>
       <p class="sc-desc">${esc(s.desc[lang])}</p>

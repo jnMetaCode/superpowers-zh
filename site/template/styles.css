@@ -429,6 +429,7 @@ footer { border-top: 1px solid var(--border-soft); margin-top: 40px; padding: 40
   background: #fff; border: 1px solid var(--border); overflow: hidden;
 }
 .sc-logo img { width: 34px; height: 34px; object-fit: contain; }
+.sc-wordmark { width: 166px; max-width: 100%; height: auto; padding: 6px 10px; border-radius: 8px; background: #fff; }
 .sc-head b { font-size: 17px; font-weight: 700; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .sc-desc {
   margin-top: 16px; flex: 1; font-size: 13.5px; line-height: 1.75; color: var(--text-dim);

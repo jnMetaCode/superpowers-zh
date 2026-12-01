@@ -40,14 +40,18 @@ Chinese community edition of [superpowers](https://github.com/obra/superpowers) 
 <table>
 <tr>
 <td width="25%">
-  <a href="https://apixo.ai/zh?utm_source=github&utm_medium=sponsorship&utm_campaign=superpowers&utm_content=logo" target="_blank"><img src="assets/sponsors/apixo-ai-card-450x250.png" alt="APIXO AI: 一站式 AI 影片製作與多模態創作平台 | 黑五特惠" width="100%"></a>
+  <a href="https://modelgo.ai/?utm_source=superpowers-zh&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=superpowers-zh&amp;ad_group_id=readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/modelgo-white.svg">
+      <img src="assets/sponsors/modelgo-black.svg" alt="ModelGo" width="100%">
+    </picture>
+  </a>
 </td>
 <td width="75%" valign="middle">
 
-**[APIXO AI](https://apixo.ai/zh?utm_source=github&utm_medium=sponsorship&utm_campaign=superpowers&utm_content=brand_mention)：一站式 AI 影片製作與多模態創作平台**
-全方位賦能日常效率與創意工作流，支援 4K 超清影片生成、Seedream 5.5 電影級出圖（低至 $0.014/張起）及 Suno 音樂創作。
-全面支援 **[MCP 協議一鍵串接](https://apixo.ai/zh/mcp?utm_source=github&utm_medium=sponsorship&utm_campaign=superpowers&utm_content=mcp_page)**，大中華區開發者免海外卡即開即用。黑五專屬福利全面開啟！
-🔥 **[立即查看 APIXO 黑五特惠活動，最高立省 40% →](https://apixo.ai/zh/deals/black-friday?utm_source=github&utm_medium=sponsorship&utm_campaign=superpowers&utm_content=black_friday)**
+[ModelGo](https://modelgo.ai/?utm_source=superpowers-zh&utm_medium=sponsorship&utm_content=readme&campaign_id=superpowers-zh&ad_group_id=readme) 是穩定的企業級 AI 大模型 API 平台，一個 API Key 即可呼叫 Claude、GPT、Gemini、DeepSeek 等最新主流模型，相容於 OpenAI 與 Anthropic 協定。呼叫費用可逐筆查詢，並提供視覺化儀表板，支援預算與消費上限管理。
+
+🎁 **註冊即享 6 折 DeepSeek V4.1 Flash，首次儲值可享 25 美元獎勵。**
 
 </td>
 </tr>
@@ -68,6 +72,21 @@ Chinese community edition of [superpowers](https://github.com/obra/superpowers) 
 🎙️ 語音能力：Whisper、TTS 等。從文案、出圖、改圖，到影片生成與配音<br>
 🎁新使用者註冊即送體驗額度，可以檢測模型能力。站內有人工客服值守！<br>
 👉香港正規企業營運 穩定供應 全綠滿血 不降智 提供發票
+
+</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="25%">
+  <a href="https://apixo.ai/zh?utm_source=github&utm_medium=sponsorship&utm_campaign=superpowers&utm_content=logo" target="_blank"><img src="assets/sponsors/apixo-ai-card-450x250.png" alt="APIXO AI: 一站式 AI 影片製作與多模態創作平台 | 黑五特惠" width="100%"></a>
+</td>
+<td width="75%" valign="middle">
+
+**[APIXO AI](https://apixo.ai/zh?utm_source=github&utm_medium=sponsorship&utm_campaign=superpowers&utm_content=brand_mention)：一站式 AI 影片製作與多模態創作平台**
+全方位賦能日常效率與創意工作流，支援 4K 超清影片生成、Seedream 5.5 電影級出圖（低至 $0.014/張起）及 Suno 音樂創作。
+全面支援 **[MCP 協議一鍵串接](https://apixo.ai/zh/mcp?utm_source=github&utm_medium=sponsorship&utm_campaign=superpowers&utm_content=mcp_page)**，大中華區開發者免海外卡即開即用。黑五專屬福利全面開啟！
+🔥 **[立即查看 APIXO 黑五特惠活動，最高立省 40% →](https://apixo.ai/zh/deals/black-friday?utm_source=github&utm_medium=sponsorship&utm_campaign=superpowers&utm_content=black_friday)**
 
 </td>
 </tr>
