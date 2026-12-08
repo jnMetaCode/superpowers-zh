@@ -59,13 +59,13 @@ Chinese community edition of [superpowers](https://github.com/obra/superpowers) 
 <table>
 <tr>
 <td width="25%">
-  <a href="https://88api.ai/sign-up?aff=MvTX">
+  <a href="https://88api.net/sign-up?aff=MvTX">
     <img src="assets/sponsors/88api.jpg" alt="88API Token 聚合平台 —— 聚合語言、編程、圖片、影片與語音模型的一站式 AI API 平台" width="100%">
   </a>
 </td>
 <td width="75%" valign="middle">
 
-[88API Token 聚合平台](https://88api.ai/sign-up?aff=MvTX)<br>
+[88API Token 聚合平台](https://88api.net/sign-up?aff=MvTX)<br>
 🧠 聚合 GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等語言與編程模型；<br>
 🎨 圖片模型：GPT-Image、Gemini、Grok 等；<br>
 🎬 影片模型：Seedance、Veo、MiniMax H3、Kling、Grok 等；<br>

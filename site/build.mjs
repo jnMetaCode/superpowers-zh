@@ -272,7 +272,7 @@ const SPONSORS = [
     tier: 'standard',
     img: '88api.jpg', w: 1254, h: 1254, code: '',
     logo: '88api.jpg',
-    url: 'https://88api.ai/sign-up?aff=MvTX',
+    url: 'https://88api.net/sign-up?aff=MvTX',
     name: { zh: '88API Token聚合平台', en: '88API Token Aggregation Platform', zht: '88API Token 聚合平台' },
     alt: {
       zh: '88API Token聚合平台 —— 聚合语言、编程、图片、视频与语音模型的一站式 AI API 平台',
