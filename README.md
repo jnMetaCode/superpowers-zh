@@ -59,6 +59,24 @@ Chinese community edition of [superpowers](https://github.com/obra/superpowers) 
 </td>
 </tr>
 </table>
+
+<table>
+<tr>
+<td width="25%" align="center" valign="middle">
+  <a href="https://www.thordata.com/products/web-scraper-api?op=flora&amp;from=superpowers-zh">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/thordata-white.svg">
+      <img src="assets/sponsors/thordata-black.svg" alt="Thordata — AI 编程工作流的 Web 数据 API" width="110">
+    </picture>
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+感谢 [Thordata](https://www.thordata.com/products/web-scraper-api?op=flora&from=superpowers-zh) 赞助本项目！**Thordata：AI 编程工作流的 Web 数据 API**。为 AI 编程工具和自动化工作流提供稳定的网页抓取、搜索和代理基础设施，帮助开发者快速接入实时 Web 数据。
+
+</td>
+</tr>
+</table>
 <table>
 <tr>
 <td width="25%">
