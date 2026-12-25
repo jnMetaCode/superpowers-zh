@@ -42,7 +42,7 @@ Chinese community edition of [superpowers](https://github.com/obra/superpowers) 
 <td width="25%">
   <a href="https://modelgo.ai/?utm_source=superpowers-zh&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=superpowers-zh&amp;ad_group_id=readme">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/modelgo-white.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jnMetaCode/superpowers-zh/main/assets/sponsors/modelgo-white.svg">
       <img src="assets/sponsors/modelgo-black.svg" alt="ModelGo" width="100%">
     </picture>
   </a>
