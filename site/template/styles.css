@@ -661,4 +661,3 @@ a.card:hover .card-more { color: var(--accent); }
   .foot-cols { flex-direction: row; flex-wrap: wrap; gap: 32px; }
 }
 
-.sponsor-banner { max-width: 100%; height: auto; }

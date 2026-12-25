@@ -62,23 +62,6 @@ Chinese community edition of [superpowers](https://github.com/obra/superpowers) 
 
 <table>
 <tr>
-<td width="25%" align="center" valign="middle">
-  <a href="https://www.thordata.com/products/web-scraper-api?op=flora&amp;from=superpowers-zh">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/thordata-white.svg">
-      <img src="assets/sponsors/thordata-black.svg" alt="Thordata — AI 编程工作流的 Web 数据 API" width="110">
-    </picture>
-  </a>
-</td>
-<td width="75%" valign="middle">
-
-感谢 [Thordata](https://www.thordata.com/products/web-scraper-api?op=flora&from=superpowers-zh) 赞助本项目！**Thordata：AI 编程工作流的 Web 数据 API**。为 AI 编程工具和自动化工作流提供稳定的网页抓取、搜索和代理基础设施，帮助开发者快速接入实时 Web 数据。
-
-</td>
-</tr>
-</table>
-<table>
-<tr>
 <td width="25%">
   <a href="https://88api.net/sign-up?aff=MvTX">
     <img src="assets/sponsors/88api.jpg" alt="88API Token聚合平台 —— 聚合语言、编程、图片、视频与语音模型的一站式 AI API 平台" width="100%">
@@ -93,23 +76,6 @@ Chinese community edition of [superpowers](https://github.com/obra/superpowers) 
 🎙️ 语音能力：Whisper、TTS 等。从文案、出图、改图，到视频生成与配音<br>
 🎁新用户注册送体验额度，可以检测模型能力。站内有人工客服值守！<br>
 👉香港正规企业运营 稳定供应 全绿满血 不降智 提供发票
-
-</td>
-</tr>
-</table>
-<table>
-<tr>
-<td width="25%">
-  <a href="https://apixo.ai/zh?utm_source=github&utm_medium=sponsorship&utm_campaign=superpowers&utm_content=logo" target="_blank">
-    <img src="assets/sponsors/apixo-ai-card-450x250.png" alt="APIXO AI: 一站式 AI 视频制作与多模态创作平台 | 黑五特惠" width="100%">
-  </a>
-</td>
-<td width="75%" valign="middle">
-
-**[APIXO AI](https://apixo.ai/zh?utm_source=github&utm_medium=sponsorship&utm_campaign=superpowers&utm_content=brand_mention)：一站式 AI 视频制作与多模态创作平台**
-全方位赋能日常效率与创意工作流，支持 4K 超清视频生成、Seedream 5.5 电影感出图（低至 $0.014/张起）及 Suno 音乐创作。
-全面支持 **[MCP 协议一键集成](https://apixo.ai/zh/mcp?utm_source=github&utm_medium=sponsorship&utm_campaign=superpowers&utm_content=mcp_page)**，国内开发者免海外卡即开即用。黑五专属福利全面开启！
-🔥 **[立即查看 APIXO 黑五特惠活动，最高立省 40% →](https://apixo.ai/zh/deals/black-friday?utm_source=github&utm_medium=sponsorship&utm_campaign=superpowers&utm_content=black_friday)**
 
 </td>
 </tr>
