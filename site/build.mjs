@@ -329,6 +329,24 @@ const SPONSORS = [
     perkShort: { zh: '首次购买 9 折优惠', en: '10% off your first purchase', zht: '首次購買 9 折優惠' },
   },
   {
+    tier: 'standard', img: 'astraflow.png', w: 133, h: 157, code: '',
+    logo: 'astraflow.png',
+    url: 'https://www.ucloud.cn/site/active/astraflow-credit?cps_code=ASUZ5FRlJfFEoXQDPQAv8v&ytag=geo_waituo_superpowers',
+    name: { zh: '星图 AstraFlow', en: 'AstraFlow', zht: '星圖 AstraFlow' },
+    alt: { zh: '星图 AstraFlow', en: 'AstraFlow', zht: '星圖 AstraFlow' },
+    desc: {
+      zh: '感谢星图AstraFlow赞助本项目！星图AstraFlow由UCloud上市公司出品，聚合MiniMax-H3、Seedance-2.5等主流视频生成模型，文案生成与视频生成一个平台全搞定，省去多端注册、多处对接。支持DeepSeek V4.1、Kimi K3、Qwen 3.8 Max、GLM 5.3、GPT-6、Claude等200+主流大模型，新模型上线当天即可接入。按按键等级，调用明细全程可查，费用透明可控。🎁新用户通过专属链接注册，即可领取25元算力金，开箱即用！企业接入：完成企业认证后，若有前端接入需求，可联系平台咨询具体事项。',
+      en: 'Thanks to AstraFlow for sponsoring this project. Made by publicly listed UCloud, AstraFlow brings leading video generation models such as MiniMax-H3 and Seedance-2.5 together with copywriting and 200+ popular language models in one platform. New models are available on launch day. Usage details are trackable and costs are transparent. New users who register through this link receive ¥25 in compute credits. For enterprise frontend integration, contact the platform after completing enterprise verification.',
+      zht: '感謝星圖AstraFlow贊助本專案！星圖AstraFlow由UCloud上市公司出品，聚合MiniMax-H3、Seedance-2.5等主流影片生成模型，文案生成與影片生成一個平台全搞定，省去多端註冊、多處對接。支援DeepSeek V4.1、Kimi K3、Qwen 3.8 Max、GLM 5.3、GPT-6、Claude等200+主流大模型，新模型上線當天即可接入。按按鍵等級，呼叫明細全程可查，費用透明可控。🎁新使用者透過專屬連結註冊，即可領取25元算力金，開箱即用！企業接入：完成企業認證後，若有前端接入需求，可聯絡平台諮詢具體事項。',
+    },
+    perk: {
+      zh: '🎁 新用户通过专属链接注册，领取 25 元算力金',
+      en: '🎁 New users get ¥25 in compute credits through this link',
+      zht: '🎁 新使用者透過專屬連結註冊，領取25元算力金',
+    },
+    perkShort: { zh: '新用户注册领取 25 元算力金', en: '¥25 compute credits for new users', zht: '新使用者註冊領取25元算力金' },
+  },
+  {
     tier: 'standard',
     img: 'volcengine.png', w: 840, h: 200, code: '',
     logo: 'logo-volcengine-icon.png',
