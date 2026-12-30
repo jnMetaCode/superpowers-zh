@@ -133,6 +133,27 @@ Chinese community edition of [superpowers](https://github.com/obra/superpowers) 
 <table>
 <tr>
 <td width="25%">
+  <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=superpowers-zh">
+    <img src="assets/sponsors/modelflare.png" alt="Modelflare" width="100%">
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+[Modelflare](https://modelflare.dev/sign-up?utm_source=github&utm_campaign=superpowers-zh) 由美国 Havenbyte LLC 运营，主打满血稳定不掺水，低成本使用 GPT、Claude、Gemini、Grok 及图片、视频等 200+ 模型。
+
+指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障；支持 24 小时无理由退款。
+
+🎁 **通过专属链接注册即送 US$0.25。单笔充值 US$20 可解锁 GPT 0.015 倍特惠分组，单笔充值 US$50 可解锁 Claude 0.1 倍特惠分组。**
+
+支持全球（含中国大陆）正规商务合作及企业咨询。
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="25%">
   <a href="https://www.volcengine.com/activity/ai618?utm_source=OWO&utm_medium=devrel-1&utm_campaign=hw&utm_term=superpowers-zh&utm_content=hw">
     <img src="assets/sponsors/volcengine.png" alt="字节火山引擎 —— 火山方舟 Agent/Coding Plan 国模套餐首购 9.9，注册免费领 2500w Token" width="100%">
   </a>

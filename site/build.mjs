@@ -368,6 +368,32 @@ const SPONSORS = [
     },
   },
   {
+    tier: 'standard', logo: 'modelflare.png', wordmark: 'banner',
+    url: 'https://modelflare.dev/sign-up?utm_source=github&utm_campaign=superpowers-zh',
+    name: { zh: 'Modelflare', en: 'Modelflare', zht: 'Modelflare' },
+    alt: { zh: 'Modelflare', en: 'Modelflare', zht: 'Modelflare' },
+    desc: {
+      zh: 'Modelflare 由美国 Havenbyte LLC 运营，主打满血稳定不掺水，低成本使用 GPT、Claude、Gemini、Grok 及图片、视频等 200+ 模型。',
+      en: 'Operated by US-based Havenbyte LLC, Modelflare offers low-cost, reliable access to 200+ full-capability models, including GPT, Claude, Gemini, Grok and models for image and video generation.',
+      zht: 'Modelflare 由美國 Havenbyte LLC 營運，主打滿血穩定不摻水，低成本使用 GPT、Claude、Gemini、Grok 及圖片、影片等 200+ 模型。',
+    },
+    perk: {
+      zh: '指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障；支持 24 小时无理由退款。\n🎁 通过专属链接注册即送 US$0.25。单笔充值 US$20 可解锁 GPT 0.015 倍特惠分组，单笔充值 US$50 可解锁 Claude 0.1 倍特惠分组。',
+      en: 'Designated OpenAI groups offer daily cache hit rate guarantees of 65% / 75% / 85%. Refunds are available within 24 hours, no questions asked.\n🎁 Get US$0.25 when you sign up through this link. A single US$20 top-up unlocks the GPT 0.015× pricing group. A single US$50 top-up unlocks the Claude 0.1× pricing group.',
+      zht: '指定 OpenAI 分組提供 65% / 75% / 85% 每日快取命中率保障；支援 24 小時無理由退款。\n🎁 透過專屬連結註冊即送 US$0.25。單筆儲值 US$20 可解鎖 GPT 0.015 倍特惠分組，單筆儲值 US$50 可解鎖 Claude 0.1 倍特惠分組。',
+    },
+    note: {
+      zh: '支持全球（含中国大陆）正规商务合作及企业咨询。',
+      en: 'Business partnerships and enterprise consultations are available worldwide, including mainland China.',
+      zht: '支援全球（含中國大陸）正規商務合作及企業諮詢。',
+    },
+    perkShort: {
+      zh: '专属链接注册送 US$0.25。单笔充值 US$20 解锁 GPT 0.015 倍，US$50 解锁 Claude 0.1 倍',
+      en: 'US$0.25 on sign-up via this link. Single top-ups of US$20 unlock GPT at 0.015× and US$50 unlock Claude at 0.1×.',
+      zht: '專屬連結註冊送 US$0.25。單筆儲值 US$20 解鎖 GPT 0.015 倍，US$50 解鎖 Claude 0.1 倍',
+    },
+  },
+  {
     tier: 'standard',
     img: 'volcengine.png', w: 840, h: 200, code: '',
     logo: 'logo-volcengine-icon.png',
