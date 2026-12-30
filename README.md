@@ -115,6 +115,24 @@ Chinese community edition of [superpowers](https://github.com/obra/superpowers) 
 <table>
 <tr>
 <td width="25%">
+  <a href="https://a6api.ai/?auth=register&amp;aff=MSfe">
+    <img src="assets/sponsors/a6api.jpg" alt="A6API · A6 Token 交易所" width="100%">
+  </a>
+</td>
+<td width="75%" valign="middle">
+
+[**A6API · AI Token 交易平台**](https://a6api.ai/?auth=register&aff=MSfe) · Token 界拼多多<br>
+🛒 **万家竞价，一站比价。** GPT 倍率低至 0.01。智能路由自动挑选又快又省的渠道，一个 Key 用全网模型。<br>
+🛡️ **保真渠道，假一赔十。** 严查掺水、假冒和 Token 虚标，价格低，品质不打折。<br>
+🎁 **每天免费 1000 万 Token**，额度每日自动刷新。每邀请 1 位好友注册，再送 1000 万 Token，邀请奖励永不过期！
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="25%">
   <a href="https://www.volcengine.com/activity/ai618?utm_source=OWO&utm_medium=devrel-1&utm_campaign=hw&utm_term=superpowers-zh&utm_content=hw">
     <img src="assets/sponsors/volcengine.png" alt="字节火山引擎 —— 火山方舟 Agent/Coding Plan 国模套餐首购 9.9，注册免费领 2500w Token" width="100%">
   </a>

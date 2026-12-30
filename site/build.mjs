@@ -347,6 +347,27 @@ const SPONSORS = [
     perkShort: { zh: '新用户注册领取 25 元算力金', en: '¥25 compute credits for new users', zht: '新使用者註冊領取25元算力金' },
   },
   {
+    tier: 'standard', logo: 'a6api.jpg', wordmark: 'banner',
+    url: 'https://a6api.ai/?auth=register&aff=MSfe',
+    name: { zh: 'A6API · AI Token 交易平台', en: 'A6API · AI Token Marketplace', zht: 'A6API · AI Token 交易平台' },
+    alt: { zh: 'A6API · A6 Token 交易所', en: 'A6API · A6 Token Exchange', zht: 'A6API · A6 Token 交易所' },
+    desc: {
+      zh: 'A6API · Token 界拼多多。万家竞价，一站比价。GPT 倍率低至 0.01，智能路由自动挑选又快又省的渠道，一个 Key 用全网模型。严查掺水、假冒和 Token 虚标，假一赔十。',
+      en: 'Compare bids from thousands of providers on A6API. GPT rates start at 0.01×. One API key covers all models, with smart routing for speed and price. A6API checks for model substitution and inflated token counts, and promises tenfold compensation for fakes.',
+      zht: 'A6API · Token 界拼多多。萬家競價，一站比價。GPT 倍率低至 0.01，智慧路由自動挑選又快又省的管道，一個 Key 用全網模型。嚴查摻水、假冒和 Token 虛標，假一賠十。',
+    },
+    perk: {
+      zh: '🎁 每天免费 1000 万 Token，额度每日自动刷新。每邀请 1 位好友注册，再送 1000 万 Token，邀请奖励永不过期！',
+      en: '🎁 Get 10 million free tokens each day. Earn another 10 million for each friend who signs up. Referral tokens never expire.',
+      zht: '🎁 每天免費 1000 萬 Token，額度每日自動更新。每邀請 1 位好友註冊，再送 1000 萬 Token，邀請獎勵永不過期！',
+    },
+    perkShort: {
+      zh: '每天免费 1000 万 Token，每邀请 1 位好友注册再送 1000 万，邀请奖励永不过期',
+      en: '10M free tokens daily. Get 10M more per referral sign-up. Referral tokens never expire.',
+      zht: '每天免費 1000 萬 Token，每邀請 1 位好友註冊再送 1000 萬，邀請獎勵永不過期',
+    },
+  },
+  {
     tier: 'standard',
     img: 'volcengine.png', w: 840, h: 200, code: '',
     logo: 'logo-volcengine-icon.png',
@@ -1163,7 +1184,7 @@ function renderSponsors(lang) {
   const cards = standard.map(s => `
     <article class="sponsor-card">
       <a class="sc-head" href="${esc(s.url)}" target="_blank" rel="sponsored nofollow noopener">
-        ${s.wordmark ? `<img class="sc-wordmark" src="/assets/sponsors/${s.logo}" alt="${esc(s.alt[lang])}" loading="lazy">` : `
+        ${s.wordmark ? `<img class="sc-wordmark${s.wordmark === 'banner' ? ' sc-wordmark-banner' : ''}" src="/assets/sponsors/${s.logo}" alt="${esc(s.alt[lang])}" loading="lazy">` : `
         <span class="sc-logo"><img src="/assets/sponsors/${s.logo}" alt="" width="36" height="36" loading="lazy"></span>
         <b>${esc(s.name[lang])}</b>`}
         <span class="sc-ext" aria-hidden="true">↗</span>
